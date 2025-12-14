@@ -1,0 +1,80 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #101022;
+    padding: 2rem;
+    max-width: 600px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+#intro-box {
+    background-color: #fff;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#intro-box h2 {
+    color: #2c3e50;
+}
+
+#intro-box ul {
+    margin-top: 0.5rem;
+    padding-left: 1.2rem;
+}
+
+.question-box {
+    background: #fff;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.options button {
+    display: block;
+    width: 100%;
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #e0e0e0;
+    cursor: pointer;
+}
+
+.options button:hover {
+    background-color: #d0d0d0;
+}
+
+#feedback {
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+#score-box {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 1.2rem;
+    color: #d0d0d0;
+}
+
+#play-again-btn {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  background-color: #7962e0;
+  color: rgb(245, 239, 239);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+#play-again-btn:hover {
+  background-color: #27ae60;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia Night Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- the head showing quiz game name -->
+    <h1>Trivia Night Quiz</h1>
+
+    <!-- 1. Start by welcoming the user and explaining the rules of the quiz. -->
+     <div id="intro-box">
+  <h2>Welcome to Trivia Night!</h2>
+  <p>
+    Here are the rules:
+    <ul>
+      <li>You'll be asked 5 multiple-choice questions.</li>
+      <li>Select the correct answer by clicking A, B, or C.</li>
+      <li>Each correct answer earns you 1 point.</li>
+      <li>You'll get feedback after each question.</li>
+      <li>At the end, you'll see your final score and a message based on your performance.</li>
+    </ul>
+    Ready to test your knowledge? Let's begin!
+  </p>
+</div>
+
+    <!-- 2. Display a series of questions and ask the user to select an answer from a list of multiple choice options. -->
+  <div id="quiz-container"></div>
+ 
+  <!-- 3. Track the user's score, adding one point for each correct answer and zero points for incorrect answers.-->
+  <div id="score-box"></div>
+
+  <!-- Play again button -->
+<button id="play-again-btn" style="display: none;">Play Again</button>
+
+   <!-- 4. Display feedback to the user after each question, letting them know whether they answered correctly or incorrectly. -->
+    <!-- 6. After all questions have been answered, the program should display the user's final score and a message congratulating them on their performance. -->
+  <div id="feedback"></div>
+
+<!-- Add cofetti effect when the final score is displayed from the Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<!-- Javascript -->
+<script src="script.js"></script>
+</body>
+</html>
